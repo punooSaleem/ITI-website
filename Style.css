@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #f1e7e7;
+    background-image: linear-gradient(to right, rgb(90, 239, 207), rgb(120, 229, 176));
+    height: 100px;
+    width: 100%;
+    display: flex;
+    /* text-align: center; */
+    box-shadow: 2px 2px 3px rgb(136, 131, 131);
+
+}
+/* here we will try to apply transaction operation on header */
+header:hover{
+    transform: scale(1.04);
+    transition-timing-function: 1.05s ease;
+    background-color: #6964e7;
+}
+
+.chclogo {
+    height: 80px;
+    width: 80px;
+    margin-left: 0px;
+    justify-content: space-evenly;
+}
+
+.headers {
+    color: blueviolet;
+    font-weight: bold;
+    display: inline-block;
+    margin: auto;
+
+
+}
+.navbar{
+    box-shadow: 3px 4px 2px rgb(237, 207, 207);
+    padding:22px 2px;
+   
+    
+}
+.navbar:hover{
+     transform: scale(1.004);
+    transition-duration: 2s;
+    transition-timing-function: 2s ease;
+}
+.navbar li {
+    display: inline;
+   padding: 2px 14px ;
+   
+}
+.navbar li a{
+    text-decoration: none;
+
+}
+h2{
+    color:rgb(245, 242, 242);
+    background-color: #817d7d;
+    border-radius: 7px ;
+    margin: 5px 2px ;
+}
+
+ div{
+    padding: 3px ;
+    /* background-color: hwb(0 95% 3%); */
+    box-shadow: 3px 2px 4px ;
+    
+ }
+ img{
+    /* background-color: #fff; */
+    float: left;
+    padding: 2px 5px ;
+    height: 300px;
+    width: 250px;
+ }
+ p{
+    padding: 12px ;
+    background-color: #fff;
+    font-family:'Courier New', Courier, monospace
+ }
+ .mainsection{
+    clear: both;
+    content: "";
+    border: 3px solid black;
+    display: table;
+ }
+ .section2{
+    height: 200px;
+    padding: 22px 13px ;
+ }
