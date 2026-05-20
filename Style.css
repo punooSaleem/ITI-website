@@ -9,6 +9,8 @@ header {
     height: 100px;
     width: 100%;
     display: flex;
+    
+    
     /* text-align: center; */
     box-shadow: 2px 2px 3px rgb(136, 131, 131);
 
@@ -32,19 +34,21 @@ header:hover{
     font-weight: bold;
     display: inline-block;
     margin: auto;
+    
 
 
 }
 .navbar{
     box-shadow: 3px 4px 2px rgb(237, 207, 207);
     padding:22px 2px;
-   
     
+
 }
 .navbar:hover{
      transform: scale(1.004);
     transition-duration: 2s;
     transition-timing-function: 2s ease;
+    
 }
 .navbar li {
     display: inline;
@@ -78,15 +82,38 @@ h2{
  p{
     padding: 12px ;
     background-color: #fff;
-    font-family:'Courier New', Courier, monospace
+    /* font-family:'Courier New', Courier, monospace */
  }
  .mainsection{
     clear: both;
     content: "";
     border: 3px solid black;
     display: table;
+    overflow: auto;
  }
+  .container{
+            display:flex;
+            justify-content:space-between;
+            align-items:flex-start;
+            margin-top:20px;
+            gap:20px;
+            padding:20px;
+        }
  .section2{
     height: 200px;
-    padding: 22px 13px ;
+    width:25%;
+    padding:22px 13px ;
+    box-shadow: 2px 2px 3px;
+ }
+ .section1{
+    height: 200px;
+    width:25%;
+    padding:22px 13px ;
+    box-shadow: 2px 2px 3px;
+ }
+ #midpara{
+    width:45%;
+    height:240px;
+      text-align:justify;
+    overflow:auto;
  }
